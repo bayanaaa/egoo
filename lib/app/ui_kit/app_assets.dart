@@ -1,0 +1,23 @@
+abstract final class AppAssets {
+  static const logo = 'assets/images/logo.png';
+  static const arrowBack = 'assets/icons/arrowOpen.svg';
+  static const doubleArrow = 'assets/icons/doubleArrows.svg';
+  static const arrowOpen = 'assets/icons/ArrowLeft.svg';
+  static const ordersIcon = 'assets/icons/Paper.svg';
+  static const addressIcon = 'assets/icons/Location.svg';
+  static const cardIcon = 'assets/icons/Card.svg';
+  static const settingsIcon = 'assets/icons/Setting.svg';
+  static const employeeIcon = 'assets/icons/Profile.svg';
+  static const timeIcon = 'assets/icons/time.svg';
+  static const fromIcon = 'assets/icons/from.svg';
+  static const toIcon = 'assets/icons/to.svg';
+  static const workIcon = 'assets/icons/Work.svg';
+  static const homeIcon = 'assets/icons/Home.svg';
+  static const delIcon = 'assets/icons/DeleteBl.svg';
+  static const taxiIcon = 'assets/images/taxiIcon.png';
+  static const courierIcon = 'assets/images/courierIcon.png';
+  static const infoCirle = 'assets/icons/InfoCircle.svg';
+  static const starIcon = 'assets/icons/Star.svg';
+  static const logoutIcon = 'assets/icons/Logout.svg';
+  static const deleteIcon = 'assets/icons/Delete.svg';
+}
